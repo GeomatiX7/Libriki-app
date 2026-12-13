@@ -1,0 +1,69 @@
+﻿LICENCIA DE USO DE Libriki
+Versión 1.1, diciembre de 2026
+
+Copyright (c) 2026 GeomatiX7. Todos los derechos reservados.
+
+Libriki es un programa gratuito, pero no es software libre ni de código abierto. Esta licencia te permite usarlo en las condiciones siguientes. Al instalar o usar Libriki, las aceptas.
+
+1. LO QUE PUEDES HACER
+   a) Instalar y usar Libriki gratis, en todos los equipos que quieras, para uso personal, educativo o profesional.
+   b) Compartir copias exactas del instalador o del ejecutable portátil, siempre que sea gratis, sin modificarlos y junto con esta licencia.
+
+2. LO QUE NO PUEDES HACER
+   a) Vender Libriki, cobrar por él o por distribuirlo, ni incluirlo en un producto o servicio de pago.
+   b) Modificarlo, descompilarlo, desensamblarlo o aplicarle ingeniería inversa, salvo en la medida en que la ley aplicable lo permita expresamente pese a esta limitación.
+   c) Quitar o alterar los avisos de copyright, esta licencia o los avisos de terceros.
+   d) Presentar como oficial una versión de Libriki que no lo sea.
+
+3. COMPONENTES DE TERCEROS
+   Libriki incluye software y tipografías de terceros (Electron, React, three.js, pdf.js, foliate-js y otros), cada uno bajo su propia licencia de código abierto. Sus textos están en THIRD-PARTY-NOTICES.txt, LICENSE.electron.txt y LICENSES.chromium.html, junto al programa. Nada en esta licencia limita los derechos que esas licencias te dan sobre esos componentes.
+
+4. TUS ARCHIVOS Y LOS SERVICIOS EN LÍNEA
+   Libriki no incluye libros, cómics ni mangas: úsalo solo con archivos que tengas derecho a usar. Tú eres responsable de los archivos que añadas.
+   Algunas funciones consultan servicios de terceros (Google Books, Open Library, AniList, MangaDex, GitHub para buscar versiones nuevas de Libriki y, solo si los activas, servicios de inteligencia artificial). Cada servicio tiene sus propias condiciones y puede cambiar o dejar de estar disponible en cualquier momento. Ajustes > Acerca de explica qué datos se envían y a dónde, y tanto la búsqueda en internet como la de actualizaciones se pueden desactivar.
+
+5. SIN GARANTÍAS
+   Libriki SE OFRECE «TAL CUAL», SIN GARANTÍAS DE NINGÚN TIPO, NI EXPRESAS NI IMPLÍCITAS, INCLUIDAS, ENTRE OTRAS, LAS DE COMERCIABILIDAD, IDONEIDAD PARA UN FIN DETERMINADO Y NO INFRACCIÓN. NO SE GARANTIZA QUE FUNCIONE SIN ERRORES NI SIN INTERRUPCIONES, NI QUE LOS DATOS OBTENIDOS DE INTERNET SEAN EXACTOS.
+
+6. LIMITACIÓN DE RESPONSABILIDAD
+   EN LA MEDIDA MÁXIMA QUE PERMITA LA LEY, GeomatiX7 NO SERÁ RESPONSABLE DE NINGÚN DAÑO, DIRECTO O INDIRECTO, INCLUIDA LA PÉRDIDA DE DATOS O DE ARCHIVOS, QUE SE DERIVE DEL USO DE Libriki O DE LA IMPOSIBILIDAD DE USARLO. Haz copias de seguridad de tus archivos.
+   Nada de esta licencia limita los derechos que la ley te reconozca como usuario y que no puedan excluirse por contrato.
+
+7. FIN DE LA LICENCIA
+   Si incumples esta licencia, se termina tu derecho a usar Libriki y debes dejar de usarlo y de distribuirlo.
+
+
+------------------------------------------------------------------------------
+Libriki LICENSE (English translation; if the two versions differ, the Spanish one prevails)
+Version 1.1, December 2026
+
+Copyright (c) 2026 GeomatiX7. All rights reserved.
+
+Libriki is free of charge, but it is not free or open-source software. This license lets you use it on the terms below. By installing or using Libriki, you accept them.
+
+1. WHAT YOU MAY DO
+   a) Install and use Libriki free of charge, on as many computers as you like, for personal, educational or professional use.
+   b) Share exact copies of the installer or the portable executable, free of charge, unmodified and together with this license.
+
+2. WHAT YOU MAY NOT DO
+   a) Sell Libriki, charge for it or for distributing it, or include it in a paid product or service.
+   b) Modify, decompile, disassemble or reverse engineer it, except to the extent that applicable law expressly permits it despite this restriction.
+   c) Remove or alter the copyright notices, this license or the third-party notices.
+   d) Present as official a version of Libriki that is not.
+
+3. THIRD-PARTY COMPONENTS
+   Libriki includes third-party software and fonts (Electron, React, three.js, pdf.js, foliate-js and others), each under its own open-source license. Their texts are in THIRD-PARTY-NOTICES.txt, LICENSE.electron.txt and LICENSES.chromium.html, next to the program. Nothing in this license limits the rights those licenses grant you over those components.
+
+4. YOUR FILES AND ONLINE SERVICES
+   Libriki does not include any books, comics or manga: only use it with files you have the right to use. You are responsible for the files you add.
+   Some features query third-party services (Google Books, Open Library, AniList, MangaDex, GitHub to look for new versions of Libriki and, only if you turn them on, artificial intelligence services). Each service has its own terms and may change or stop being available at any time. Settings > About explains what data is sent and where, and both the internet lookup and the update check can be turned off.
+
+5. NO WARRANTY
+   Libriki IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT. THERE IS NO GUARANTEE THAT IT WILL WORK WITHOUT ERRORS OR INTERRUPTIONS, OR THAT DATA OBTAINED FROM THE INTERNET WILL BE ACCURATE.
+
+6. LIMITATION OF LIABILITY
+   TO THE FULLEST EXTENT PERMITTED BY LAW, GeomatiX7 SHALL NOT BE LIABLE FOR ANY DAMAGES, DIRECT OR INDIRECT, INCLUDING LOSS OF DATA OR FILES, ARISING FROM THE USE OF Libriki OR THE INABILITY TO USE IT. Keep backups of your files.
+   Nothing in this license limits any rights the law grants you as a user that cannot be excluded by contract.
+
+7. TERMINATION
+   If you breach this license, your right to use Libriki ends and you must stop using and distributing it.
