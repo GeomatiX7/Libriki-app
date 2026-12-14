@@ -1,0 +1,4 @@
+# Finales de línea iguales en todos los equipos: LF en el repositorio.
+* text=auto eol=lf
+*.png binary
+*.ico binary
